@@ -1,0 +1,25 @@
+=== DATA OVERVIEW ===
+N rows:28195
+N vaccines:112 N manufacturers:130 N countries:206
+Year range:2005-2025
+Price NA:5939 Price<=0:4
+
+=== CHECK 1: CHINA MANUFACTURER RECORDS ===
+KW all rows: records =680 vaccines =26 manufacturers =22
+KW priced rows: records =426 vaccines =26
+WL all rows: records =690 vaccines =27 manufacturers =24
+WL priced rows: records =435 vaccines =27
+
+=== CHECK 2: WITHIN-VACCINE PRICE GAP (KW) ===
+N =10614 vaccines =26 china records =426
+coef = -0.530074  OLS_SE = 0.040727  OLS_p = 1.98e-38  CL_SE = 0.234647  CL_p = 0.03285  pct = -41.14%
+
+=== CHECK 2b: WITHIN-VACCINE GAP (WHITELIST) ===
+N =10653 vaccines =27 china records =435
+coef = -0.550211  OLS_SE = 0.040191  CL_SE = 0.225389  CL_p = 0.02176  pct = -42.32%
+
+=== CHECK 3: CRUDE BINARY DID ===
+interaction coef (has_china:post) =NA (ALIASED/DROPPED)
+model matrix rank =130of132columns
+aliased/dropped terms:factor(Vaccine)sIPV, has_china:post
+=> has_china:post perfectly collinear with vaccine FE; identification FAILS as expected

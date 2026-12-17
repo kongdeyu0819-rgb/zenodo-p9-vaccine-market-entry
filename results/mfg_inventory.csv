@@ -1,0 +1,130 @@
+"Manufacturer","n_records","n_vaccines","first_year","last_year"
+"Serum Institute of India Pvt. Ltd.",5241,31,2005,2025
+"GSK",4229,52,2005,2025
+"Sanofi",3838,49,2005,2025
+"Merck/MSD",2149,22,2013,2025
+"Pfizer",1999,13,2013,2025
+"LG Chem Ltd",960,11,2006,2025
+"Biological E. Limited",852,16,2014,2025
+"Bul Bio - National Center of Infectious and Parasitic Diseases Ltd.",745,8,2006,2025
+"PT Bio Farma (Persero)",741,21,2013,2025
+"Bilthoven Biologicals",610,4,2014,2025
+"Bharat Biotech International Limited",391,13,2013,2025
+"AstraZeneca",345,6,2017,2025
+"Green Cross Corporation",330,7,2014,2025
+"Microgen",297,25,2013,2025
+"Japan BCG Laboratory",275,1,2005,2025
+"Chumakov Federal Scientific Center",269,9,2014,2025
+"Janssen Vaccines Corp.",257,7,2013,2024
+"AJ Vaccines A/S",224,7,2016,2025
+"Serum Life Sciences",209,13,2025,2025
+"Sinovac Biotech Co. Ltd",198,7,2016,2025
+"Abbott Biologicals BV",195,3,2014,2025
+"Beijing Institute of Biological Products Co., Ltd. (CNBG Subsidiary)",184,8,2019,2025
+"Sanofi Healthcare India Private Limited (India)",172,7,2005,2022
+"Moderna",167,1,2020,2025
+"Panacea Biotec Ltd.",142,4,2014,2025
+"CSL Seqirus",123,7,2014,2025
+"Chengdu Institute of Biological Products Co.,Ltd",103,7,2014,2025
+"Torlak",99,6,2014,2025
+"Bio-Manguinhos/Fiocruz",91,8,2016,2025
+"Gamaleya Research Institute",88,2,2021,2025
+"SK Bioscience Co., Ltd.",73,7,2017,2025
+"Bavarian Nordic",69,5,2016,2025
+"Boryung",58,11,2016,2025
+"GreenSignal Bio Pharma Limited",55,2,2016,2025
+"Butantan",53,10,2016,2025
+"Other",50,22,2020,2020
+"Biomed Lublin",46,1,2013,2024
+"Haffkine Bio Pharmaceutical Corporation Ltd",46,2,2014,2025
+"Arabio",43,9,2016,2025
+"Institute of Vaccines and Medical Biologicals, Vietnam",37,4,2015,2025
+"Petrovax",34,3,2016,2025
+"Novavax",33,1,2021,2025
+"EuBiologics Co., Ltd.",29,1,2017,2023
+"POLYVAC",29,5,2015,2025
+"Wuhan Institute of Biological Products Co.,Ltd (CNBG Subsidiary)",29,6,2019,2025
+"Chiron Behring Vaccines Private Ltd.",27,1,2016,2025
+"Sinergium Biotech",27,9,2016,2025
+"Chinese Institute of Medical Biology",26,4,2016,2025
+"IBSS Biomed",26,7,2013,2025
+"Valneva",26,4,2017,2025
+"Center for Genetic Engineering and Biotechnology",25,4,2015,2023
+"VABIOTECH",25,5,2015,2025
+"Institut Pasteur de Dakar",24,1,2016,2019
+"Staten Serum Institute",22,3,2013,2015
+"Walvax",21,3,2016,2025
+"China National Biotech Group",20,10,2016,2016
+"Vacsera",20,4,2017,2025
+"GPO-MBP Co., Ltd.",19,6,2015,2024
+"Korea Vaccine",19,5,2017,2025
+"Razi Vaccine & Serum Research Institute",19,6,2016,2025
+"Eubiologics Co., Ltd.",17,1,2020,2025
+"Indian Immunologicals Ltd",17,6,2017,2025
+"State Research Center for Applied Microbiology & Biotechnology, Russia",17,3,2015,2025
+"Binnopharm",16,3,2018,2025
+"MassBiologics",15,1,2013,2024
+"Shanghai Institute of Biological Products Co.,Ltd (CNBG Subsidiary)",14,2,2019,2025
+"Berna Biotech",13,3,2009,2019
+"Novartis",13,5,2007,2015
+"Finlay Institute",12,5,2016,2022
+"Il-Yang Pharmaceutical Co., LTD.",12,2,2017,2025
+"Institut Pasteur Iran",12,4,2016,2025
+"Institut Pasteur de Tunis",11,1,2016,2025
+"Intervax Biol. Ltd.",11,4,2014,2022
+"Takeda",11,6,2024,2025
+"Bio-Med",10,3,2016,2020
+"BioVac",10,3,2016,2025
+"CanSino Biologicals",10,1,2021,2022
+"Changchun Keygen Biological Products Co.,Ltd (CNBG Subsidiary)",10,3,2017,2025
+"Saint Petersburg Scientific Research Institute of Vaccines and Serums",10,3,2021,2025
+"BioKangtai",9,1,2016,2025
+"Thai Red Cross",9,2,2015,2023
+"Dalian Hissen",8,1,2016,2024
+"Imunoloski zavod Zagreb",8,4,2013,2015
+"PaxVax",8,2,2013,2019
+"Xiamen Innovax Biotech Co. Ltd.",8,1,2023,2025
+"BIRMEX",7,2,2016,2021
+"Biken",7,4,2024,2025
+"Changsheng Bio-Technology",7,4,2014,2018
+"FORT LLC",7,2,2023,2025
+"Lanzhou Institute of Biological Products Co.,Ltd (CNBG Subsidiary)",7,2,2019,2025
+"Zhejiang Pukang Biology",7,1,2016,2025
+"Beijing Minhai Biotec Group",6,3,2016,2024
+"Dynavax Technologies Corp",6,1,2019,2024
+"Hualan Biological Bacterin Co., Ltd",6,1,2015,2018
+"Changchun Institute of Biological Products Co. Ltd. (CNBG Subsidiary)",5,1,2021,2025
+"Ezequiel Dias Foundation (FUNED)",5,2,2016,2020
+"HIPRA Human Health",5,1,2023,2025
+"Ministry of Defense, Russia",5,1,2017,2025
+"Espromed Bio",4,4,2017,2017
+"GCBC Vaccines",4,3,2025,2025
+"Green Bamboo",4,1,2022,2025
+"Julphar",4,1,2021,2022
+"KM Biologics Co Ltd",4,3,2024,2025
+"Chengdu Kanghua",3,2,2019,2022
+"Farmeks",3,1,2016,2016
+"Fundacao Ataulpho de Paiva",3,1,2016,2018
+"Liaoning Chengda Biotechnology",3,1,2019,2025
+"North China Pharmaceutical Group",3,1,2016,2025
+"Shifa Pharmed",3,1,2021,2023
+"Synthaverse",3,1,2025,2025
+"Baxter",2,2,2017,2017
+"China National Biotech Group Tiantan",2,1,2016,2016
+"Curevac",2,1,2021,2022
+"Fluart Innovative Vaccines Kft",2,1,2024,2025
+"M. Aikimbayev Kazakh Scientific Center of Quarantine and Zoonotic Diseases",2,1,2016,2017
+"Medicago Inc",2,1,2021,2022
+"Zydus",2,2,2025,2025
+"Aim Honesty / Hanxin",1,1,2025,2025
+"Anhui Zhifei Longcom Biopharmaceutical",1,1,2022,2022
+"Biotis Pharmaceutical Indonesia",1,1,2025,2025
+"Cadila Health Care LTD",1,1,2015,2015
+"DAVAC",1,1,2015,2015
+"Denka Seiken Co., Ltd.",1,1,2024,2024
+"Mechnikov Research Institute of Vaccines and Sera",1,1,2021,2021
+"Nanolek",1,1,2024,2024
+"Nuron Biotech",1,1,2014,2014
+"PT Etana Biotechnologies Indonesia",1,1,2025,2025
+"VBI Vaccines",1,1,2023,2023
+"Vaxine Pty Ltd",1,1,2021,2021

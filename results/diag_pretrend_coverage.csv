@@ -1,0 +1,6 @@
+"event_time","n_records","n_vaccines","is_reference"
+-5,359,11,FALSE
+-4,125,9,FALSE
+-3,241,15,FALSE
+-2,310,17,FALSE
+-1,441,20,TRUE

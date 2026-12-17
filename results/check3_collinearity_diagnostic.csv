@@ -1,0 +1,5 @@
+"diagnostic","value"
+"interaction_coef","NA_DROPPED"
+"model_rank","130"
+"model_cols","132"
+"aliased_terms","factor(Vaccine)sIPV; has_china:post"
