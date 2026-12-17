@@ -1,0 +1,26 @@
+{
+  "title": "Replication package for: Entry of Chinese vaccine manufacturers and procurement prices - a staggered event study using WHO market information, 2005-2025",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "Kong, Deyu",
+      "orcid": "0009-0002-3621-5719"
+    },
+    {
+      "name": "Huang, Minghao",
+      "orcid": "0000-0001-9129-1744"
+    },
+    {
+      "name": "Dong, Jige",
+      "orcid": "0009-0006-5606-8305"
+    }
+  ],
+  "description": "Analysis scripts and derived results. WHO MI4A source data not redistributed; see README.txt.",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "vaccine procurement",
+    "WHO MI4A",
+    "event study",
+    "replication"
+  ]
+}
